@@ -53,7 +53,7 @@ Git • Linux • SSH • Grafana • Postman • Cloudflare
 # GitHub Contributions
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-gitblock.svg" alt="GitHub 3D Contribution Graph" />
+  <img src="https://cdn.jsdelivr.net/gh/anhduckkzz/anhduckkzz@main/profile-3d-contrib/profile-gitblock.svg" alt="GitHub 3D Contribution Graph" />
 </p>
 
 ###
